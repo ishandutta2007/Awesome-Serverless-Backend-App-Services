@@ -1,0 +1,169 @@
+<svg width="1200" height="300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6e7681;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing lines -->
+    <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <!-- Glow filter for text -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Subtle glow for animated elements -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Animated flowing grid lines (background, behind text) -->
+  <g opacity="0.15">
+    <line x1="0" y1="60" x2="1200" y2="60" stroke="url(#lineGradient)" stroke-width="1">
+      <animate attributeName="x1" values="0;-100;0" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;1100;1200" dur="20s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="120" x2="1200" y2="120" stroke="url(#lineGradient)" stroke-width="1">
+      <animate attributeName="x1" values="0;100;0" dur="25s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;1300;1200" dur="25s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="180" x2="1200" y2="180" stroke="url(#lineGradient)" stroke-width="1">
+      <animate attributeName="x1" values="0;-80;0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;1120;1200" dur="18s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="240" x2="1200" y2="240" stroke="url(#lineGradient)" stroke-width="1">
+      <animate attributeName="x1" values="0;60;0" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;1260;1200" dur="22s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Animated vertical flowing lines -->
+  <g opacity="0.1">
+    <line x1="150" y1="0" x2="150" y2="300" stroke="url(#lineGradient)" stroke-width="1">
+      <animate attributeName="y1" values="0;-50;0" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="300;250;300" dur="15s" repeatCount="indefinite"/>
+    </line>
+    <line x1="400" y1="0" x2="400" y2="300" stroke="url(#lineGradient)" stroke-width="1">
+      <animate attributeName="y1" values="0;60;0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="300;360;300" dur="18s" repeatCount="indefinite"/>
+    </line>
+    <line x1="700" y1="0" x2="700" y2="300" stroke="url(#lineGradient)" stroke-width="1">
+      <animate attributeName="y1" values="0;-40;0" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="300;260;300" dur="20s" repeatCount="indefinite"/>
+    </line>
+    <line x1="950" y1="0" x2="950" y2="300" stroke="url(#lineGradient)" stroke-width="1">
+      <animate attributeName="y1" values="0;70;0" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="300;370;300" dur="16s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Floating geometric shapes (subtle, behind text) -->
+  <g opacity="0.08" filter="url(#softGlow)">
+    <circle cx="200" cy="80" r="40">
+      <animate attributeName="cy" values="80;60;80" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="40;35;40" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="900" cy="220" r="60">
+      <animate attributeName="cy" values="220;240;220" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="60;55;60" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="1000" y="40" width="50" height="50" rx="8" transform="rotate(15 1025 65)">
+      <animateTransform attributeName="transform" type="rotate" values="15 1025 65;25 1025 65;15 1025 65" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="300" y="200" width="40" height="40" rx="6" transform="rotate(-10 320 220)">
+      <animateTransform attributeName="transform" type="rotate" values="-10 320 220;5 320 220;-10 320 220" dur="14s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  
+  <!-- Subtle animated dots pattern -->
+  <g opacity="0.06">
+    <circle cx="100" cy="150" r="3">
+      <animate attributeName="opacity" values="0.06;0.3;0.06" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="50" r="2">
+      <animate attributeName="opacity" values="0.06;0.25;0.06" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="250" r="4">
+      <animate attributeName="opacity" values="0.06;0.3;0.06" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="100" r="2">
+      <animate attributeName="opacity" values="0.06;0.2;0.06" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="280" r="3">
+      <animate attributeName="opacity" values="0.06;0.25;0.06" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Main Title - IN FOREGROUND -->
+  <text x="600" y="135" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#titleGradient)" filter="url(#glow)" dominant-baseline="middle" letter-spacing="1.5">Awesome Serverless Backend & App Services</text>
+  
+  <!-- Subtitle - IN FOREGROUND -->
+  <text x="600" y="185" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" dominant-baseline="middle" letter-spacing="0.5">Curated BaaS Platforms • Self-Hosted Alternatives • Edge Functions • Realtime Sync</text>
+  
+  <!-- Decorative separator line - IN FOREGROUND -->
+  <line x1="400" y1="215" x2="800" y2="215" stroke="url(#titleGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  
+  <!-- Small decorative dots on separator -->
+  <circle cx="400" cy="215" r="4" fill="url(#titleGradient)" opacity="0.8"/>
+  <circle cx="800" cy="215" r="4" fill="url(#titleGradient)" opacity="0.8"/>
+  <circle cx="600" cy="215" r="3" fill="url(#titleGradient)" opacity="0.6">
+    <animate attributeName="r" values="3;5;3" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Version/Date badge - IN FOREGROUND -->
+  <g transform="translate(980, 240)">
+    <rect x="0" y="0" width="180" height="35" rx="17.5" fill="#21262d" opacity="0.9" stroke="#30363d" stroke-width="1"/>
+    <text x="90" y="22" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#8b949e" dominant-baseline="middle">Last Updated: Dec 2026</text>
+  </g>
+  
+  <!-- Category badges - IN FOREGROUND -->
+  <g transform="translate(40, 240)">
+    <rect x="0" y="0" width="120" height="30" rx="15" fill="#1f6feb" opacity="0.2" stroke="#1f6feb" stroke-width="1"/>
+    <text x="60" y="19" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#58a6ff" dominant-baseline="middle">BaaS</text>
+  </g>
+  <g transform="translate(175, 240)">
+    <rect x="0" y="0" width="140" height="30" rx="15" fill="#a371f7" opacity="0.2" stroke="#a371f7" stroke-width="1"/>
+    <text x="70" y="19" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#d2a8ff" dominant-baseline="middle">Self-Hosted</text>
+  </g>
+  <g transform="translate(330, 240)">
+    <rect x="0" y="0" width="130" height="30" rx="15" fill="#f78166" opacity="0.2" stroke="#f78166" stroke-width="1"/>
+    <text x="65" y="19" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#ffa198" dominant-baseline="middle">Edge Functions</text>
+  </g>
+  <g transform="translate(475, 240)">
+    <rect x="0" y="0" width="140" height="30" rx="15" fill="#3fb950" opacity="0.2" stroke="#3fb950" stroke-width="1"/>
+    <text x="70" y="19" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#5fd668" dominant-baseline="middle">Realtime Sync</text>
+  </g>
+</svg>
